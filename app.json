@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "ROOM DIAMOND",
+    "slug": "room-diamond",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.roomdiamond.app"
+    },
+    "android": {
+      "package": "com.roomdiamond.app"
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
