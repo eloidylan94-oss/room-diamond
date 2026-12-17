@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#08090c" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Riddick" />
+  <title>Riddick</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="icon.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <button class="icon-button" id="privacyButton" aria-label="Niveau de confidentialité">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg>
+      </button>
+      <div class="brand"><span class="brand-dot"></span>RIDDICK</div>
+      <button class="icon-button" id="clearButton" aria-label="Effacer la conversation">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M8 6V3h8v3m-9 0 1 15h8l1-15M10 10v7M14 10v7"/></svg>
+      </button>
+    </header>
+
+    <section class="orb-stage" aria-label="Assistant Riddick">
+      <div class="rings" aria-hidden="true"><span></span><span></span><span></span></div>
+      <button class="orb" id="micButton" aria-label="Parler à Riddick">
+        <span class="orb-core"></span>
+      </button>
+      <div class="status" id="status">Touchez pour parler</div>
+    </section>
+
+    <section class="conversation" id="conversation" aria-live="polite">
+      <div class="message assistant">Je suis Riddick. Dites-moi ce que vous voulez, ou écrivez-moi ici.</div>
+    </section>
+
+    <section class="composer">
+      <button class="quick" id="briefingButton">Briefing du jour</button>
+      <div class="input-row">
+        <input id="messageInput" type="text" enterkeyhint="send" autocomplete="off" placeholder="Votre message…" aria-label="Votre message" />
+        <button class="send" id="sendButton" aria-label="Envoyer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+        </button>
+      </div>
+      <div class="privacy-note"><span></span> Aucune carte, aucun paiement, aucune donnée financière</div>
+    </section>
+  </main>
+
+  <dialog id="privacyDialog">
+    <form method="dialog">
+      <h2>Confidentialité</h2>
+      <p>Riddick fonctionne dans votre navigateur. Cette version ne demande pas l’accès à vos contacts, photos, banque, cartes ou paiement.</p>
+      <p>Autorisez seulement le micro si vous souhaitez parler. Vous pouvez aussi écrire, sans microphone.</p>
+      <button class="dialog-close" value="close">Compris</button>
+    </form>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
